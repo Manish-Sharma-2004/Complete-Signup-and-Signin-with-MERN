@@ -28,7 +28,7 @@ function Singup(){
         }
 
         try{
-            const url = 'http://localhost:8080/auth/singup';
+            const url = `${REACT_APP_API_URL}/auth/singup`;
             const response = await fetch(url, {
                 method: 'POST',
                 headers:{
